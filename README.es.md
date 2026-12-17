@@ -1,6 +1,6 @@
 # Meu Destino — ¿tu empleo tiene los días contados?
 
-[![Cuál será tu destino](guia/assets/banner-es.jpg)](https://inematds.github.io/meu-destino/guia/es/)
+[![Cuál será tu destino](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-meu-destino/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -11,8 +11,8 @@ Incluye dos pruebas en el navegador. Una muestra qué parte de tu trabajo puede 
 qué tan protegido estás y te propone un plan de 90 días. También incluye una investigación con fuentes sobre personas
 asalariadas, emprendedoras y trabajadoras independientes. La prueba ofrece una estimación. Para usarla, basta con un celular.
 
-- **Prueba:** https://inematds.github.io/meu-destino/app/?lang=es
-- **Guía:** https://inematds.github.io/meu-destino/guia/es/
+- **Prueba:** https://linnoff88-dev.github.io/arckhe-meu-destino/app/?lang=es
+- **Guía:** https://linnoff88-dev.github.io/arckhe-meu-destino/guia/es/
 - **Investigación:** [pesquisa/PESQUISA.md](pesquisa/PESQUISA.md) · criterios en [pesquisa/CRITERIOS.md](pesquisa/CRITERIOS.md)
 - **🎬 Video:** [Deja de hacer el trabajo que la IA ya hace: la prueba de la hoja de respuestas (3 min)](https://www.youtube.com/watch?v=1FGZLwNDAOE) (en portugués)
 
@@ -22,7 +22,7 @@ Para pedirle ayuda a tu IA, pega el texto de [kit/PEDIDO-PARA-SUA-IA.md](kit/PED
 
 ## Instalación técnica
 
-Puedes usar la prueba sin instalar nada. Para ejecutarla en local, usa `git clone https://github.com/inematds/meu-destino` y abre
+Puedes usar la prueba sin instalar nada. Para ejecutarla en local, usa `git clone https://github.com/linnoff88-dev/arckhe-meu-destino` y abre
 `app/index.html`. En la terminal puedes usar estos comandos con Node 18 o posterior, sin dependencias.
 
 ```bash

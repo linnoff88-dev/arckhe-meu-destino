@@ -1,6 +1,6 @@
 # Meu Destino — is your job on the way out?
 
-[![What will your future look like?](guia/assets/banner-en.jpg)](https://inematds.github.io/meu-destino/guia/en/)
+[![What will your future look like?](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-meu-destino/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -9,8 +9,8 @@
 A free kit for anyone who earns a living through their own work and wants to understand how AI and robots could affect their livelihood.
 It includes two browser-based assessments. One estimates how much of your work machines can do. The other shows how protected you are and gives you a 90-day plan. The kit also includes research with sources on employees, entrepreneurs, and freelancers. The assessment gives you an estimate. A phone is all you need to use it.
 
-- **Assessment:** https://inematds.github.io/meu-destino/app/?lang=en
-- **Guide:** https://inematds.github.io/meu-destino/guia/en/
+- **Assessment:** https://linnoff88-dev.github.io/arckhe-meu-destino/app/?lang=en
+- **Guide:** https://linnoff88-dev.github.io/arckhe-meu-destino/guia/en/
 - **Research:** [pesquisa/PESQUISA.md](pesquisa/PESQUISA.md) · criteria in [pesquisa/CRITERIOS.md](pesquisa/CRITERIOS.md)
 - **🎬 Video:** [Stop doing work AI already does: the answer key test (3 min)](https://www.youtube.com/watch?v=1FGZLwNDAOE) (in Portuguese)
 
@@ -20,7 +20,7 @@ To get help from your AI assistant, paste the text from [kit/PEDIDO-PARA-SUA-IA.
 
 ## Technical setup
 
-You can take the assessment without installing anything. To run it locally, run `git clone https://github.com/inematds/meu-destino` and open
+You can take the assessment without installing anything. To run it locally, run `git clone https://github.com/linnoff88-dev/arckhe-meu-destino` and open
 `app/index.html`. The following commands run in a terminal with Node 18 or later and require no dependencies.
 
 ```bash

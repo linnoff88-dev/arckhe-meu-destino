@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Qual será o meu destino? · INEMA.CLUB</title>
+<title>Qual será o meu destino? · ARCKHÉ AI</title>
 <meta name="description" content="Teste grátis: qual será o seu destino com IA e robôs, e quando o seu emprego já era.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--fundo:#0c0c10;--caixa:#17171e;--linha:#2c2c38;--texto:#f4f4f6;--fraco:#b4b4c0;--am:#FACC15}
+:root{--fundo:#0a0a14;--caixa:#17171e;--linha:#2c2c38;--texto:#f4f4f6;--fraco:#b4b4c0;--am:#6C67BD}
 *{box-sizing:border-box}body{margin:0;background:var(--fundo);color:var(--texto);font:17px/1.55 Inter,system-ui,sans-serif}
 main{max-width:680px;margin:0 auto;padding:20px 16px 60px}
 h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.2}h1{font-size:30px;margin:18px 0 8px}h2{font-size:23px}h3{font-size:17px;margin:22px 0 6px}
@@ -16,7 +17,7 @@ p{margin:8px 0}.fraco{color:var(--fraco);font-size:15px}
 nav{display:flex;justify-content:space-between;align-items:center;gap:8px}
 button,.botao{font:600 16px Inter,system-ui,sans-serif;background:var(--caixa);color:var(--texto);border:1px solid var(--linha);border-radius:10px;padding:13px 16px;cursor:pointer;text-decoration:none;display:inline-block;min-height:44px}
 button:hover,button:focus-visible,.botao:hover{border-color:var(--am)}
-button.forte{background:var(--am);color:#0c0c10;border-color:var(--am)}
+button.forte{background:var(--am);color:#0a0a14;border-color:var(--am)}
 .lang button{padding:8px 11px}.lang button[aria-pressed=true]{border-color:var(--am);color:var(--am)}
 .caixa{background:var(--caixa);border:1px solid var(--linha);border-radius:14px;padding:18px;margin:14px 0}
 .opcoes{display:grid;gap:10px;margin-top:14px}.opcoes button{text-align:left}
@@ -97,13 +98,13 @@ function resultado() {
 function rodape(tela) {
   const p = document.createElement('p'); p.className = 'fraco';
   const pasta = lang === 'pt' ? '../guia/' : `../guia/${lang}/`;
-  [[t().guia, pasta], [t().fontes, 'https://github.com/inematds/meu-destino/tree/main/pesquisa'], [t().clube, 'https://inema.club']].forEach(([s, h], k) => { if (k) p.append(' · '); const a = texto('a', s); a.href = h; p.appendChild(a); });
+  [[t().guia, pasta], [t().fontes, 'https://github.com/linnoff88-dev/arckhe-meu-destino/tree/main/pesquisa'], [t().clube, 'https://arckhe']].forEach(([s, h], k) => { if (k) p.append(' · '); const a = texto('a', s); a.href = h; p.appendChild(a); });
   tela.appendChild(p);
 }
 
 function idioma(l) {
   lang = l; document.documentElement.lang = l === 'pt' ? 'pt-BR' : l;
-  document.title = t().titulo + ' · INEMA.CLUB';
+  document.title = t().titulo + ' · ARCKHÉ AI';
   el('casa').textContent = t().inicio;
   document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.textContent.toLowerCase() === l));
   if (!teste) inicio(); else if (passo < lista().length) pergunta(); else resultado();

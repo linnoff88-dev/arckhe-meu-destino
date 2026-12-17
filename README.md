@@ -1,6 +1,6 @@
 # Meu Destino — seu emprego já era?
 
-[![Qual será seu destino](guia/assets/banner.jpg)](https://inematds.github.io/meu-destino/guia/)
+[![Qual será seu destino](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-meu-destino/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -11,8 +11,8 @@ Traz dois testes no navegador (um mostra o quanto do seu trabalho a máquina alc
 plano de 90 dias) e uma pesquisa com fontes sobre assalariados, empreendedores e freelancers. O teste é uma
 estimativa, não uma previsão. Para usar, basta um celular.
 
-- **Teste:** https://inematds.github.io/meu-destino/app/
-- **Guia:** https://inematds.github.io/meu-destino/guia/
+- **Teste:** https://linnoff88-dev.github.io/arckhe-meu-destino/app/
+- **Guia:** https://linnoff88-dev.github.io/arckhe-meu-destino/guia/
 - **Pesquisa:** [pesquisa/PESQUISA.md](pesquisa/PESQUISA.md) · critérios em [pesquisa/CRITERIOS.md](pesquisa/CRITERIOS.md)
 - **🎬 Vídeo:** [Pare de fazer o trabalho que a IA já faz: o teste do gabarito (3 min)](https://www.youtube.com/watch?v=1FGZLwNDAOE)
 
@@ -22,7 +22,7 @@ Para pedir ajuda à sua IA, cole o texto de [kit/PEDIDO-PARA-SUA-IA.md](kit/PEDI
 
 ## Instalação técnica
 
-Não há instalação para usar o teste. Para rodar local: `git clone https://github.com/inematds/meu-destino` e abra
+Não há instalação para usar o teste. Para rodar local: `git clone https://github.com/linnoff88-dev/arckhe-meu-destino` e abra
 `app/index.html`. No terminal (Node 18 ou mais novo, sem dependências):
 
 ```bash
